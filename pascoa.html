@@ -15,7 +15,7 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var-bg;
+            background-color: var(--bg);
             color: var(--text);
             line-height: 1.6;
             margin: 0;
@@ -44,7 +44,7 @@
         }
 
         h1 { margin-bottom: 0.5rem; }
-        h2 { color: var(--primary); border-left: 5px solid var(--primary); padding-left: 10px; }
+        h2 { color: var(--primary); border-left: 5px solid var(--primary); padding-left: 10px; margin-top: 2rem; }
 
         .btn-quiz {
             background-color: #00b894;
@@ -114,28 +114,35 @@
 
 <article>
     <h2>O Algoritmo do Coelho</h2>
+
     <p>Na escola de Vila Digital, o assunto do momento não era o chocolate, mas o <strong>"Easter Hunter"</strong>, um jogo de realidade aumentada que todos tinham no celular. O objetivo era simples: escanear o máximo de "ovos virtuais" pela cidade para subir no ranking global e ganhar um prêmio misterioso.</p>
     
-    <p>Caio era o líder do ranking. Ele não tirava seus olhos da tela. Enquanto caminhava, quase atropelava as pessoas, focado apenas nos bônus de <strong>"XP de Páscoa"</strong>. Bia, sua amiga inseparável, preferia observar o mundo real.
-    <p>— "Caio, olha aquele jardim! Os girassóis floresceram bem a tempo da Páscoa" — disse Bia, apontando para a praça.<br>
-	<p>— "Caio, olha aquele ninho! Os filhotes nasceram bem a tempo da Páscoa." — disse Bia, apontando para as árvores.<br>
-   <p> — "Não dá, Bia!" Tem um ovo épico de 500 pontos escondido atrás daquela estátua. Se eu não pegar agora, o Lucas me ultrapassa!" — respondeu Caio, sem nem levantar a cabeça.</p>
+    <p>Caio era o líder do ranking. Ele não tirava seus olhos da tela. Enquanto caminhava, quase atropelava as pessoas, focado apenas nos bônus de <strong>"XP de Páscoa"</strong>. Bia, sua amiga inseparável, preferia observar o mundo real.</p>
+
+    <p>— "Caio, olha aquele jardim! Os girassóis floresceram bem a tempo da Páscoa" — disse Bia, apontando para a praça.</p>
+    <p>— "Caio, olha aquele ninho! Os filhotes nasceram bem a tempo da Páscoa." — disse Bia, apontando para as árvores.</p>
+    <p>— "Não dá, Bia! Tem um ovo épico de 500 pontos escondido atrás daquela estátua. Se eu não pegar agora, o Lucas me ultrapassa!" — respondeu Caio, sem nem levantar a cabeça.</p>
 
     <p>De repente, o celular de Caio travou. A tela ficou preta e um ícone de coelho pixelado apareceu com uma mensagem: <strong>"Bateria Social: 0%. Recarregue para continuar."</strong> Caio começou a mexer sem parar no celular. "Não! Quebrou! Onde eu vou carregar isso agora?" Caio entrou em pânico. Ele se sentia perdido sem o mapa digital.</p>
+    
     <p>Bia sorriu e guardou o próprio celular na mochila. Dizendo a Caio. — "Acho que o jogo quer que você use outro tipo de GPS. Vem comigo." </p>
-Sem a distração da tela, Caio começou a notar coisas que o algoritmo não mostrava: </p>
-<strong>O Som:</strong> O sino da igreja matriz tocando uma melodia que ele nunca tinha reparado.</p>
-<strong>O Cheiro:</strong> O aroma de pão de mel saindo da padaria do Seu Jorge, que estava distribuindo fatias para quem passava.</p>
-<strong>A Realidade:</strong> Ele viu a Dona Maricota, uma senhora que morava sozinha, tentando carregar duas sacolas pesadas de compras para o almoço de domingo.</p>
+    <p>Sem a distração da tela, Caio começou a notar coisas que o algoritmo não mostrava: </p>
 
-— "Bia, a gente devia ajudar ela, né?" — sugeriu Caio, sentindo um "clique" diferente, que não vinha de um aplicativo.
-Os dois ajudaram a senhora até o portão. Em agradecimento, Dona Maricota não deu a eles um "ovo virtual", mas dois ovos de galinha cozidos, pintados à mão com cores vibrantes — uma tradição que ela mantinha desde criança.
-— "Esses são os ovos mais bonitos que eu já vi" — admitiu Caio, tocando a textura da tinta seca.
-    <p>Ao ajudar a senhora, Caio recebeu dois ovos pintados à mão.Naquela noite, o celular de Caio voltou a funcionar. O jogo enviou uma notificação:<strong> "Parabéns! Você desbloqueou a conquista secreta: Conexão Humana."</strong>
+    <p><strong>O Som:</strong> O sino da igreja matriz tocando uma melodia que ele nunca tinha reparado.</p>
+    <p><strong>O Cheiro:</strong> O aroma de pão de mel saindo da padaria do Seu Jorge, que estava distribuindo fatias para quem passava.</p>
 
-<p>Caio percebeu que, em 2026, com tanta tecnologia, o maior desafio de Páscoa não era encontrar o que estava escondido no código de um app, mas sim o que estava escondido bem na frente dos seus olhos:<strong> a oportunidade de ser presente na vida das pessoas.</strong>
+    <p><strong>A Realidade:</strong> Ele viu a Dona Maricota, uma senhora que morava sozinha, tentando carregar duas sacolas pesadas de compras para o almoço de domingo.</p>
 
-<p>A Páscoa tinha sido reinicializada. E, desta vez, não precisou de Wi-Fi.</em></p>
+    <p>— "Bia, a gente devia ajudar ela, né?" — sugeriu Caio, sentindo um "clique" diferente, que não vinha de um aplicativo.</p>
+    <p>Os dois ajudaram a senhora até o portão. Em agradecimento, Dona Maricota não deu a eles um "ovo virtual", mas dois ovos de galinha cozidos, pintados à mão com cores vibrantes — uma tradição que ela mantinha desde criança.</p>
+    
+    <p>— "Esses são os ovos mais bonitos que eu já vi" — admitiu Caio, tocando a textura da tinta seca.</p>
+    
+    <p>Ao ajudar a senhora, Caio recebeu dois ovos pintados à mão. Naquela noite, o celular de Caio voltou a funcionar. O jogo enviou uma notificação: <strong>"Parabéns! Você desbloqueou a conquista secreta: Conexão Humana."</strong></p>
+
+    <p>Caio percebeu que, em 2026, com tanta tecnologia, o maior desafio de Páscoa não era encontrar o que estava escondido no código de um app, mas sim o que estava escondido bem na frente dos seus olhos: <strong>a oportunidade de ser presente na vida das pessoas.</strong></p>
+
+    <p>A Páscoa tinha sido reinicializada. E, desta vez, não precisou de Wi-Fi.</p>
 </article>
 
 <button class="btn-quiz" onclick="openModal()">Abrir Desafio de Compreensão</button>
@@ -170,7 +177,6 @@ Os dois ajudaram a senhora até o portão. Em agradecimento, Dona Maricota não 
         { q: "Como o título 'O Algoritmo do Coelho' se relaciona com o final da história?", a: ["Mostra que a vida é controlada por robôs.", "Faz um contraste entre a frieza dos cálculos (algoritmos) e o calor das ações humanas.", "Indica que o coelho da Páscoa agora é um ciborgue."], c: 1 }
     ];
 
-    // FUNÇÃO PARA EMBARALHAR (Fisher-Yates)
     function shuffle(array) {
         for (let i = array.length - 1; i > 0; i--) {
             const j = Math.floor(Math.random() * (i + 1));
@@ -189,16 +195,14 @@ Os dois ajudaram a senhora até o portão. Em agradecimento, Dona Maricota não 
     function loadQuestions() {
         const container = document.getElementById("questionsContainer");
         container.innerHTML = "";
-
-        shuffle(questions); // embaralha perguntas
+        shuffle(questions);
 
         questions.forEach((item, index) => {
             let options = item.a.map((text, i) => ({
                 text: text,
                 correct: i === item.c
             }));
-
-            shuffle(options); // embaralha alternativas
+            shuffle(options);
 
             let html = `<div class="question">
                 <p><strong>${index + 1}. ${item.q}</strong></p>
@@ -219,7 +223,6 @@ Os dois ajudaram a senhora até o portão. Em agradecimento, Dona Maricota não 
     function calculateResult() {
         let score = 0;
         let answered = 0;
-
         const total = document.querySelectorAll(".question").length;
 
         for (let i = 0; i < total; i++) {
@@ -237,7 +240,6 @@ Os dois ajudaram a senhora até o portão. Em agradecimento, Dona Maricota não 
 
         const resDiv = document.getElementById("result");
         resDiv.style.display = "block";
-
         resDiv.innerHTML = `
             <h3>Você acertou ${score} de ${total}!</h3>
             <p>${score >= 8 
