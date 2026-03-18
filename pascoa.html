@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leitura Interativa: O Algoritmo do Coelho</title>
+    <style>
+        :root {
+            --primary: #6c5ce7;
+            --secondary: #a29bfe;
+            --bg: #f9f9fb;
+            --text: #2d3436;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var-bg;
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            width: 100%;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        article {
+            max-width: 800px;
+            background: var(--white);
+            margin: 2rem 1rem;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        h1 { margin-bottom: 0.5rem; }
+        h2 { color: var(--primary); border-left: 5px solid var(--primary); padding-left: 10px; }
+
+        .btn-quiz {
+            background-color: #00b894;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s;
+            margin-bottom: 3rem;
+        }
+
+        .btn-quiz:hover { transform: scale(1.05); background-color: #00a087; }
+
+        /* MODAL STYLES */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            overflow-y: auto;
+        }
+
+        .modal-content {
+            background-color: var(--white);
+            margin: 5% auto;
+            padding: 2rem;
+            width: 90%;
+            max-width: 700px;
+            border-radius: 15px;
+            position: relative;
+        }
+
+        .close {
+            position: absolute;
+            right: 20px;
+            top: 10px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .question { margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 15px; }
+        .options label { display: block; margin: 8px 0; cursor: pointer; }
+        
+        #result { 
+            display: none; 
+            text-align: center; 
+            padding: 20px; 
+            background: #e1f5fe; 
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Páscoa 2026</h1>
+    <p>Uma história sobre conexão e renovação</p>
+</header>
+
+<article>
+    <h2>O Algoritmo do Coelho</h2>
+    <p>Na escola de Vila Digital, o assunto do momento não era o chocolate, mas o <strong>"Easter Hunter"</strong>, um jogo de realidade aumentada que todos tinham no celular. O objetivo era simples: escanear o máximo de "ovos virtuais" pela cidade para subir no ranking global e ganhar um prêmio misterioso.</p>
+    
+    <p>Caio era o líder do ranking. Ele não tirava seus olhos da tela. Enquanto caminhava, quase atropelava as pessoas, focado apenas nos bônus de <strong>"XP de Páscoa"</strong>. Bia, sua amiga inseparável, preferia observar o mundo real.
+    <p>— "Caio, olha aquele jardim! Os girassóis floresceram bem a tempo da Páscoa" — disse Bia, apontando para a praça.<br>
+	<p>— "Caio, olha aquele ninho! Os filhotes nasceram bem a tempo da Páscoa." — disse Bia, apontando para as árvores.<br>
+   <p> — "Não dá, Bia!" Tem um ovo épico de 500 pontos escondido atrás daquela estátua. Se eu não pegar agora, o Lucas me ultrapassa!" — respondeu Caio, sem nem levantar a cabeça.</p>
+
+    <p>De repente, o celular de Caio travou. A tela ficou preta e um ícone de coelho pixelado apareceu com uma mensagem: <strong>"Bateria Social: 0%. Recarregue para continuar."</strong> Caio começou a mexer sem parar no celular. "Não! Quebrou! Onde eu vou carregar isso agora?" Caio entrou em pânico. Ele se sentia perdido sem o mapa digital.</p>
+    <p>Bia sorriu e guardou o próprio celular na mochila. Dizendo a Caio. — "Acho que o jogo quer que você use outro tipo de GPS. Vem comigo." </p>
+Sem a distração da tela, Caio começou a notar coisas que o algoritmo não mostrava: </p>
+<strong>O Som:</strong> O sino da igreja matriz tocando uma melodia que ele nunca tinha reparado.</p>
+<strong>O Cheiro:</strong> O aroma de pão de mel saindo da padaria do Seu Jorge, que estava distribuindo fatias para quem passava.</p>
+<strong>A Realidade:</strong> Ele viu a Dona Maricota, uma senhora que morava sozinha, tentando carregar duas sacolas pesadas de compras para o almoço de domingo.</p>
+
+— "Bia, a gente devia ajudar ela, né?" — sugeriu Caio, sentindo um "clique" diferente, que não vinha de um aplicativo.
+Os dois ajudaram a senhora até o portão. Em agradecimento, Dona Maricota não deu a eles um "ovo virtual", mas dois ovos de galinha cozidos, pintados à mão com cores vibrantes — uma tradição que ela mantinha desde criança.
+— "Esses são os ovos mais bonitos que eu já vi" — admitiu Caio, tocando a textura da tinta seca.
+    <p>Ao ajudar a senhora, Caio recebeu dois ovos pintados à mão.Naquela noite, o celular de Caio voltou a funcionar. O jogo enviou uma notificação:<strong> "Parabéns! Você desbloqueou a conquista secreta: Conexão Humana."</strong>
+
+<p>Caio percebeu que, em 2026, com tanta tecnologia, o maior desafio de Páscoa não era encontrar o que estava escondido no código de um app, mas sim o que estava escondido bem na frente dos seus olhos:<strong> a oportunidade de ser presente na vida das pessoas.</strong>
+
+<p>A Páscoa tinha sido reinicializada. E, desta vez, não precisou de Wi-Fi.</em></p>
+</article>
+
+<button class="btn-quiz" onclick="openModal()">Abrir Desafio de Compreensão</button>
+
+<div id="quizModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Desafio de Páscoa</h2>
+        <p>Responda às 10 perguntas sobre a história e o sentido da Páscoa:</p>
+        <hr>
+        
+        <form id="quizForm">
+            <div id="questionsContainer"></div>
+            <button type="button" onclick="calculateResult()" style="background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; width: 100%;">Finalizar Quiz</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+</div>
+
+<script>
+    const questions = [
+        { q: "No início, qual a principal diferença entre Caio e Bia?", a: ["Caio foca na tela (virtual), enquanto Bia foca no ambiente (real).", "Caio gosta de girassóis e Bia prefere tecnologia.", "Caio joga no computador e Bia joga no celular."], c: 0 },
+        { q: "O que a mensagem 'Bateria Social: 0%' simboliza no texto?", a: ["Que o celular do Caio era velho.", "O esgotamento das interações humanas reais devido ao uso excessivo de telas.", "Que não havia Wi-Fi disponível na praça."], c: 1 },
+        { q: "Ao sugerir 'outro tipo de GPS', a que Bia se refere?", a: ["A um novo aplicativo de mapas.", "À intuição e ao olhar atento para as pessoas e o ambiente ao redor.", "A um mapa de papel que ela carregava na mochila."], c: 1 },
+        { q: "Por que Caio passou a notar sons e cheiros apenas quando o celular travou?", a: ["Porque o jogo estava com o volume muito alto.", "Porque a distração digital impedia sua percepção sensorial do mundo real.", "Porque a padaria e a igreja estavam fechadas antes."], c: 1 },
+        { q: "O que representa o 'clique' que Caio sentiu ao ver Dona Maricota?", a: ["Um defeito no hardware do celular.", "O despertar da empatia e da vontade de ajudar o próximo.", "O som de um novo bônus de pontos no jogo."], c: 1 },
+        { q: "Qual a principal diferença entre os ovos da Dona Maricota e o ovo do jogo?", a: ["Os de Dona Maricota eram caros, os do jogo eram grátis.", "Os de Dona Maricota representavam afeto e tradição, os do jogo eram apenas código e pontos.", "Os do jogo eram coloridos, os de Dona Maricota eram brancos."], c: 1 },
+        { q: "Qual o sentido da notificação final 'Conexão Humana'?", a: ["Indica que Caio achou um sinal de Wi-Fi aberto.", "Sugere que o verdadeiro objetivo da vida (e da Páscoa) é o contato com as pessoas.", "Mostra que o Lucas hackeou o celular do Caio."], c: 1 },
+        { q: "O que significa dizer que a Páscoa foi 'reinicializada'?", a: ["Que o jogo voltou para o nível 1.", "Que o sentido da data foi renovado, voltando aos valores de presença e união.", "Que o celular de Caio precisou ser formatado."], c: 1 },
+        { q: "Qual a crítica central sobre o ano de 2026 no texto?", a: ["Que os celulares do futuro quebram muito fácil.", "Que a tecnologia pode cegar as pessoas para as necessidades de quem está ao lado.", "Que os jogos de realidade aumentada são perigosos para o trânsito."], c: 1 },
+        { q: "Como o título 'O Algoritmo do Coelho' se relaciona com o final da história?", a: ["Mostra que a vida é controlada por robôs.", "Faz um contraste entre a frieza dos cálculos (algoritmos) e o calor das ações humanas.", "Indica que o coelho da Páscoa agora é um ciborgue."], c: 1 }
+    ];
+
+    // FUNÇÃO PARA EMBARALHAR (Fisher-Yates)
+    function shuffle(array) {
+        for (let i = array.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [array[i], array[j]] = [array[j], array[i]];
+        }
+    }
+
+    function openModal() {
+        document.getElementById("quizModal").style.display = "block";
+    }
+
+    function closeModal() {
+        document.getElementById("quizModal").style.display = "none";
+    }
+
+    function loadQuestions() {
+        const container = document.getElementById("questionsContainer");
+        container.innerHTML = "";
+
+        shuffle(questions); // embaralha perguntas
+
+        questions.forEach((item, index) => {
+            let options = item.a.map((text, i) => ({
+                text: text,
+                correct: i === item.c
+            }));
+
+            shuffle(options); // embaralha alternativas
+
+            let html = `<div class="question">
+                <p><strong>${index + 1}. ${item.q}</strong></p>
+                <div class="options">`;
+
+            options.forEach((opt, i) => {
+                html += `<label>
+                    <input type="radio" name="q${index}" value="${opt.correct}">
+                    ${opt.text}
+                </label>`;
+            });
+
+            html += `</div></div>`;
+            container.innerHTML += html;
+        });
+    }
+
+    function calculateResult() {
+        let score = 0;
+        let answered = 0;
+
+        const total = document.querySelectorAll(".question").length;
+
+        for (let i = 0; i < total; i++) {
+            const selected = document.querySelector(`input[name="q${i}"]:checked`);
+            if (selected) {
+                answered++;
+                if (selected.value === "true") score++;
+            }
+        }
+
+        if (answered < total) {
+            alert("Responda todas as questões antes de finalizar!");
+            return;
+        }
+
+        const resDiv = document.getElementById("result");
+        resDiv.style.display = "block";
+
+        resDiv.innerHTML = `
+            <h3>Você acertou ${score} de ${total}!</h3>
+            <p>${score >= 8 
+                ? "🌟 Excelente! Você compreendeu profundamente a história." 
+                : "👍 Bom trabalho! Releia alguns trechos para melhorar ainda mais."}
+            </p>
+        `;
+    }
+
+    window.onload = loadQuestions;
+</script>
+
+</body>
+</html>
